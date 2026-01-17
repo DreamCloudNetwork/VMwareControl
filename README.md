@@ -1,0 +1,2 @@
+# VmwareContorl
+通过SSH批量远程控制EXSi服务器中的虚拟机

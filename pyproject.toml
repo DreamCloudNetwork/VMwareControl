@@ -1,0 +1,9 @@
+[project]
+name = "vmwarecontorl"
+version = "0.1.0"
+description = "通过SSH批量远程控制EXSi服务器中的虚拟机"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "paramiko>=4.0.0",
+]
